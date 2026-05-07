@@ -4,24 +4,25 @@
   <title>OpenPixel</title>
   <style>
     body { font-family: sans-serif; text-align: center; background-color: #f0f0f0; }
-    button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; border-radius: 8px; background-color: #007bff; color: white; border: none; }
+    button:hover { background-color: #0056b3; }
   </style>
 </head>
 <body>
 
   <h1>My Game Collection</h1>
-  <p>Click the button below to open a blank page with a message!</p>
+  <p>Click below to play Connect 4 in a new tab!</p>
 
-  <button onclick="openGame()">Play Game</button>
+  <button onclick="openGame()">Play Connect 4</button>
 
   <script>
     function openGame() {
       // 1. Open a new blank window
       var win = window.open('about:blank', '_blank');
 
-      // 2. Add content to that blank window
-      win.document.write('<h1>The game would load here!</h1>');
-      win.document.write('<p>You can replace this text with a game link or embed code.</p>');
+      // 2. This part puts your Connect 4 game into the blank window
+      // It uses an iframe to fill the whole screen
+      win.document.write('<iframe src="https://imtoaster.github.io/OpenPixel/c4-master/" style="position:fixed; top:0; left:0; width:100%; height:100%; border:none; margin:0;"></iframe>');
     }
   </script>
 

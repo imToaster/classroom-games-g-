@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OpenPixel</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; background-color: #f0f0f0; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1>My Game Collection</h1>
+  <p>Click the button below to open a blank page with a message!</p>
+
+  <button onclick="openGame()">Play Game</button>
+
+  <script>
+    function openGame() {
+      // 1. Open a new blank window
+      var win = window.open('about:blank', '_blank');
+
+      // 2. Add content to that blank window
+      win.document.write('<h1>The game would load here!</h1>');
+      win.document.write('<p>You can replace this text with a game link or embed code.</p>');
+    }
+  </script>
+
+</body>
+</html>
